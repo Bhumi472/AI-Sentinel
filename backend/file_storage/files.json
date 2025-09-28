@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ae75348302694ddba6f501d6ba6beeb3",
+    "name": "Data.csv",
+    "type": "dataset",
+    "filename": "ae75348302694ddba6f501d6ba6beeb3.csv",
+    "original_filename": "Data.csv",
+    "extension": "csv",
+    "size_bytes": 125204,
+    "size": "0.12 MB",
+    "uploadedAt": "2025-09-28T08:12:47.192658",
+    "filepath": "file_storage\\datasets\\ae75348302694ddba6f501d6ba6beeb3.csv",
+    "status": "uploaded"
+  },
+  {
+    "id": "3802dfc9b66449c2a1871729f4e155f5",
+    "name": "import_pandas_as_pd.pkl",
+    "type": "model",
+    "filename": "3802dfc9b66449c2a1871729f4e155f5.pkl",
+    "original_filename": "import_pandas_as_pd.pkl",
+    "extension": "pkl",
+    "size_bytes": 797,
+    "size": "0.0 MB",
+    "uploadedAt": "2025-09-28T12:35:06.468366",
+    "filepath": "file_storage\\uploaded_models\\3802dfc9b66449c2a1871729f4e155f5.pkl",
+    "status": "uploaded"
+  },
+  {
+    "id": "553344c4cba5462ebb0cf1768e0bb306",
+    "name": "BostonHousing.csv",
+    "type": "dataset",
+    "filename": "553344c4cba5462ebb0cf1768e0bb306.csv",
+    "original_filename": "BostonHousing.csv",
+    "extension": "csv",
+    "size_bytes": 36242,
+    "size": "0.03 MB",
+    "uploadedAt": "2025-09-28T13:04:08.767629",
+    "filepath": "file_storage\\datasets\\553344c4cba5462ebb0cf1768e0bb306.csv",
+    "status": "uploaded"
+  },
+  {
+    "id": "293367976af64e54aa04bcf13912cddc",
+    "name": "trained_model.pkl",
+    "type": "model",
+    "filename": "293367976af64e54aa04bcf13912cddc.pkl",
+    "original_filename": "trained_model.pkl",
+    "extension": "pkl",
+    "size_bytes": 878,
+    "size": "0.0 MB",
+    "uploadedAt": "2025-09-28T15:18:43.251352",
+    "filepath": "file_storage\\uploaded_models\\293367976af64e54aa04bcf13912cddc.pkl",
+    "status": "uploaded"
+  }
+]

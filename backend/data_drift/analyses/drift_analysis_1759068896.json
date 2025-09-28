@@ -1,0 +1,308 @@
+{
+  "analysis_id": "drift_analysis_1759068896",
+  "timestamp": "2025-09-28T14:14:56.451834",
+  "reference_file": "file_storage\\datasets\\553344c4cba5462ebb0cf1768e0bb306.csv",
+  "current_file": "file_storage\\datasets\\553344c4cba5462ebb0cf1768e0bb306.csv",
+  "model_file": "file_storage\\uploaded_models\\3802dfc9b66449c2a1871729f4e155f5.pkl",
+  "overall_psi": 0.0,
+  "overall_status": "stable",
+  "summary": {
+    "total_features": 14,
+    "drift_detected": 0,
+    "warnings": 0,
+    "stable": 14
+  },
+  "drift_features": [
+    {
+      "feature": "chas",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.0691699604743083,
+        "std": 0.25399404134041037,
+        "unique_count": 2
+      },
+      "current_stats": {
+        "mean": 0.0691699604743083,
+        "std": 0.25399404134041037,
+        "unique_count": 2
+      }
+    },
+    {
+      "feature": "dis",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 3.795042687747036,
+        "std": 2.105710126627611,
+        "unique_count": 412
+      },
+      "current_stats": {
+        "mean": 3.795042687747036,
+        "std": 2.105710126627611,
+        "unique_count": 412
+      }
+    },
+    {
+      "feature": "b",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 356.6740316205534,
+        "std": 91.29486438415783,
+        "unique_count": 357
+      },
+      "current_stats": {
+        "mean": 356.6740316205534,
+        "std": 91.29486438415783,
+        "unique_count": 357
+      }
+    },
+    {
+      "feature": "indus",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 11.13677865612648,
+        "std": 6.860352940897585,
+        "unique_count": 76
+      },
+      "current_stats": {
+        "mean": 11.13677865612648,
+        "std": 6.860352940897585,
+        "unique_count": 76
+      }
+    },
+    {
+      "feature": "nox",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.5546950592885376,
+        "std": 0.11587767566755595,
+        "unique_count": 81
+      },
+      "current_stats": {
+        "mean": 0.5546950592885376,
+        "std": 0.11587767566755595,
+        "unique_count": 81
+      }
+    },
+    {
+      "feature": "ptratio",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 18.455533596837945,
+        "std": 2.1649455237144406,
+        "unique_count": 46
+      },
+      "current_stats": {
+        "mean": 18.455533596837945,
+        "std": 2.1649455237144406,
+        "unique_count": 46
+      }
+    },
+    {
+      "feature": "age",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 68.57490118577076,
+        "std": 28.148861406903617,
+        "unique_count": 356
+      },
+      "current_stats": {
+        "mean": 68.57490118577076,
+        "std": 28.148861406903617,
+        "unique_count": 356
+      }
+    },
+    {
+      "feature": "rad",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 9.549407114624506,
+        "std": 8.707259384239366,
+        "unique_count": 9
+      },
+      "current_stats": {
+        "mean": 9.549407114624506,
+        "std": 8.707259384239366,
+        "unique_count": 9
+      }
+    },
+    {
+      "feature": "medv",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 22.532806324110677,
+        "std": 9.197104087379818,
+        "unique_count": 229
+      },
+      "current_stats": {
+        "mean": 22.532806324110677,
+        "std": 9.197104087379818,
+        "unique_count": 229
+      }
+    },
+    {
+      "feature": "crim",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 3.613523557312254,
+        "std": 8.60154510533249,
+        "unique_count": 504
+      },
+      "current_stats": {
+        "mean": 3.613523557312254,
+        "std": 8.60154510533249,
+        "unique_count": 504
+      }
+    },
+    {
+      "feature": "lstat",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 12.653063241106722,
+        "std": 7.141061511348571,
+        "unique_count": 455
+      },
+      "current_stats": {
+        "mean": 12.653063241106722,
+        "std": 7.141061511348571,
+        "unique_count": 455
+      }
+    },
+    {
+      "feature": "rm",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 6.284634387351779,
+        "std": 0.7026171434153233,
+        "unique_count": 446
+      },
+      "current_stats": {
+        "mean": 6.284634387351779,
+        "std": 0.7026171434153233,
+        "unique_count": 446
+      }
+    },
+    {
+      "feature": "tax",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 408.2371541501976,
+        "std": 168.53711605495903,
+        "unique_count": 66
+      },
+      "current_stats": {
+        "mean": 408.2371541501976,
+        "std": 168.53711605495903,
+        "unique_count": 66
+      }
+    },
+    {
+      "feature": "zn",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 11.363636363636363,
+        "std": 23.32245299451514,
+        "unique_count": 26
+      },
+      "current_stats": {
+        "mean": 11.363636363636363,
+        "std": 23.32245299451514,
+        "unique_count": 26
+      }
+    }
+  ],
+  "model_info": {
+    "error": "Could not load model"
+  },
+  "dataset_info": {
+    "reference_rows": 506,
+    "reference_columns": 14,
+    "current_rows": 506,
+    "current_columns": 14,
+    "common_features": [
+      "chas",
+      "dis",
+      "b",
+      "indus",
+      "nox",
+      "ptratio",
+      "age",
+      "rad",
+      "medv",
+      "crim",
+      "lstat",
+      "rm",
+      "tax",
+      "zn"
+    ]
+  }
+}

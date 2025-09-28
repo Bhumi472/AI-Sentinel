@@ -1,0 +1,669 @@
+{
+  "analysis_id": "drift_analysis_1759063246",
+  "timestamp": "2025-09-28T12:40:46.826144",
+  "reference_file": "file_storage\\datasets\\ae75348302694ddba6f501d6ba6beeb3.csv",
+  "current_file": "file_storage\\datasets\\ae75348302694ddba6f501d6ba6beeb3.csv",
+  "model_file": "file_storage\\uploaded_models\\3802dfc9b66449c2a1871729f4e155f5.pkl",
+  "overall_psi": 0.0,
+  "overall_status": "stable",
+  "summary": {
+    "total_features": 32,
+    "drift_detected": 0,
+    "warnings": 0,
+    "stable": 32
+  },
+  "drift_features": [
+    {
+      "feature": "perimeter_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 107.26121265377857,
+        "std": 33.602542269036356,
+        "unique_count": 514
+      },
+      "current_stats": {
+        "mean": 107.26121265377857,
+        "std": 33.602542269036356,
+        "unique_count": 514
+      }
+    },
+    {
+      "feature": "texture_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 19.289648506151142,
+        "std": 4.301035768166949,
+        "unique_count": 479
+      },
+      "current_stats": {
+        "mean": 19.289648506151142,
+        "std": 4.301035768166949,
+        "unique_count": 479
+      }
+    },
+    {
+      "feature": "radius_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 16.269189806678387,
+        "std": 4.833241580469323,
+        "unique_count": 457
+      },
+      "current_stats": {
+        "mean": 16.269189806678387,
+        "std": 4.833241580469323,
+        "unique_count": 457
+      }
+    },
+    {
+      "feature": "symmetry_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.18116186291739894,
+        "std": 0.027414281336035715,
+        "unique_count": 432
+      },
+      "current_stats": {
+        "mean": 0.18116186291739894,
+        "std": 0.027414281336035715,
+        "unique_count": 432
+      }
+    },
+    {
+      "feature": "perimeter_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 2.8660592267135327,
+        "std": 2.0218545540421076,
+        "unique_count": 533
+      },
+      "current_stats": {
+        "mean": 2.8660592267135327,
+        "std": 2.0218545540421076,
+        "unique_count": 533
+      }
+    },
+    {
+      "feature": "concave points_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.011796137082601054,
+        "std": 0.006170285174046869,
+        "unique_count": 507
+      },
+      "current_stats": {
+        "mean": 0.011796137082601054,
+        "std": 0.006170285174046869,
+        "unique_count": 507
+      }
+    },
+    {
+      "feature": "symmetry_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.2900755711775044,
+        "std": 0.061867467537518685,
+        "unique_count": 500
+      },
+      "current_stats": {
+        "mean": 0.2900755711775044,
+        "std": 0.061867467537518685,
+        "unique_count": 500
+      }
+    },
+    {
+      "feature": "smoothness_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.0963602811950791,
+        "std": 0.01406412813767362,
+        "unique_count": 474
+      },
+      "current_stats": {
+        "mean": 0.0963602811950791,
+        "std": 0.01406412813767362,
+        "unique_count": 474
+      }
+    },
+    {
+      "feature": "compactness_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.025478138840070295,
+        "std": 0.017908179325677388,
+        "unique_count": 541
+      },
+      "current_stats": {
+        "mean": 0.025478138840070295,
+        "std": 0.017908179325677388,
+        "unique_count": 541
+      }
+    },
+    {
+      "feature": "concavity_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.0887993158172232,
+        "std": 0.07971980870789348,
+        "unique_count": 537
+      },
+      "current_stats": {
+        "mean": 0.0887993158172232,
+        "std": 0.07971980870789348,
+        "unique_count": 537
+      }
+    },
+    {
+      "feature": "fractal_dimension_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.0839458172231986,
+        "std": 0.018061267348893986,
+        "unique_count": 535
+      },
+      "current_stats": {
+        "mean": 0.0839458172231986,
+        "std": 0.018061267348893986,
+        "unique_count": 535
+      }
+    },
+    {
+      "feature": "area_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 654.8891036906855,
+        "std": 351.914129181653,
+        "unique_count": 539
+      },
+      "current_stats": {
+        "mean": 654.8891036906855,
+        "std": 351.914129181653,
+        "unique_count": 539
+      }
+    },
+    {
+      "feature": "symmetry_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.02054229876977153,
+        "std": 0.008266371528798399,
+        "unique_count": 498
+      },
+      "current_stats": {
+        "mean": 0.02054229876977153,
+        "std": 0.008266371528798399,
+        "unique_count": 498
+      }
+    },
+    {
+      "feature": "compactness_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.10434098418277679,
+        "std": 0.052812757932512194,
+        "unique_count": 537
+      },
+      "current_stats": {
+        "mean": 0.10434098418277679,
+        "std": 0.052812757932512194,
+        "unique_count": 537
+      }
+    },
+    {
+      "feature": "concavity_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.27218848330404216,
+        "std": 0.2086242806081323,
+        "unique_count": 539
+      },
+      "current_stats": {
+        "mean": 0.27218848330404216,
+        "std": 0.2086242806081323,
+        "unique_count": 539
+      }
+    },
+    {
+      "feature": "concavity_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.03189371634446397,
+        "std": 0.03018606032298841,
+        "unique_count": 533
+      },
+      "current_stats": {
+        "mean": 0.03189371634446397,
+        "std": 0.03018606032298841,
+        "unique_count": 533
+      }
+    },
+    {
+      "feature": "radius_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.40517205623901575,
+        "std": 0.2773127329861039,
+        "unique_count": 540
+      },
+      "current_stats": {
+        "mean": 0.40517205623901575,
+        "std": 0.2773127329861039,
+        "unique_count": 540
+      }
+    },
+    {
+      "feature": "texture_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 25.677223198594024,
+        "std": 6.146257623038319,
+        "unique_count": 511
+      },
+      "current_stats": {
+        "mean": 25.677223198594024,
+        "std": 6.146257623038319,
+        "unique_count": 511
+      }
+    },
+    {
+      "feature": "area_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 880.5831282952548,
+        "std": 569.356992669949,
+        "unique_count": 544
+      },
+      "current_stats": {
+        "mean": 880.5831282952548,
+        "std": 569.356992669949,
+        "unique_count": 544
+      }
+    },
+    {
+      "feature": "concave points_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.11460622319859401,
+        "std": 0.06573234119594207,
+        "unique_count": 492
+      },
+      "current_stats": {
+        "mean": 0.11460622319859401,
+        "std": 0.06573234119594207,
+        "unique_count": 492
+      }
+    },
+    {
+      "feature": "smoothness_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.007040978910369069,
+        "std": 0.0030025179438390656,
+        "unique_count": 547
+      },
+      "current_stats": {
+        "mean": 0.007040978910369069,
+        "std": 0.0030025179438390656,
+        "unique_count": 547
+      }
+    },
+    {
+      "feature": "perimeter_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 91.96903339191564,
+        "std": 24.298981038754906,
+        "unique_count": 522
+      },
+      "current_stats": {
+        "mean": 91.96903339191564,
+        "std": 24.298981038754906,
+        "unique_count": 522
+      }
+    },
+    {
+      "feature": "fractal_dimension_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.06279760984182776,
+        "std": 0.007060362795084459,
+        "unique_count": 499
+      },
+      "current_stats": {
+        "mean": 0.06279760984182776,
+        "std": 0.007060362795084459,
+        "unique_count": 499
+      }
+    },
+    {
+      "feature": "compactness_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.25426504393673116,
+        "std": 0.157336488913742,
+        "unique_count": 529
+      },
+      "current_stats": {
+        "mean": 0.25426504393673116,
+        "std": 0.157336488913742,
+        "unique_count": 529
+      }
+    },
+    {
+      "feature": "texture_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 1.2168534270650264,
+        "std": 0.5516483926172023,
+        "unique_count": 519
+      },
+      "current_stats": {
+        "mean": 1.2168534270650264,
+        "std": 0.5516483926172023,
+        "unique_count": 519
+      }
+    },
+    {
+      "feature": "diagnosis",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "categorical",
+      "reference_stats": {
+        "mean": null,
+        "std": null,
+        "unique_count": 2
+      },
+      "current_stats": {
+        "mean": null,
+        "std": null,
+        "unique_count": 2
+      }
+    },
+    {
+      "feature": "id",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 30371831.432337433,
+        "std": 125020585.61222365,
+        "unique_count": 569
+      },
+      "current_stats": {
+        "mean": 30371831.432337433,
+        "std": 125020585.61222365,
+        "unique_count": 569
+      }
+    },
+    {
+      "feature": "radius_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 14.127291739894552,
+        "std": 3.5240488262120775,
+        "unique_count": 456
+      },
+      "current_stats": {
+        "mean": 14.127291739894552,
+        "std": 3.5240488262120775,
+        "unique_count": 456
+      }
+    },
+    {
+      "feature": "smoothness_worst",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.13236859402460457,
+        "std": 0.022832429404835465,
+        "unique_count": 411
+      },
+      "current_stats": {
+        "mean": 0.13236859402460457,
+        "std": 0.022832429404835465,
+        "unique_count": 411
+      }
+    },
+    {
+      "feature": "concave points_mean",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.04891914586994728,
+        "std": 0.038802844859153605,
+        "unique_count": 542
+      },
+      "current_stats": {
+        "mean": 0.04891914586994728,
+        "std": 0.038802844859153605,
+        "unique_count": 542
+      }
+    },
+    {
+      "feature": "area_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 40.337079086116,
+        "std": 45.49100551613181,
+        "unique_count": 528
+      },
+      "current_stats": {
+        "mean": 40.337079086116,
+        "std": 45.49100551613181,
+        "unique_count": 528
+      }
+    },
+    {
+      "feature": "fractal_dimension_se",
+      "psi": 0.0,
+      "js_divergence": 0.0,
+      "ks_statistic": 0.0,
+      "ks_pvalue": 1.0,
+      "status": "stable",
+      "data_type": "numeric",
+      "reference_stats": {
+        "mean": 0.0037949038664323374,
+        "std": 0.002646070967089195,
+        "unique_count": 545
+      },
+      "current_stats": {
+        "mean": 0.0037949038664323374,
+        "std": 0.002646070967089195,
+        "unique_count": 545
+      }
+    }
+  ],
+  "model_info": {
+    "error": "Could not load model"
+  },
+  "dataset_info": {
+    "reference_rows": 569,
+    "reference_columns": 33,
+    "current_rows": 569,
+    "current_columns": 33,
+    "common_features": [
+      "perimeter_worst",
+      "texture_mean",
+      "radius_worst",
+      "symmetry_mean",
+      "perimeter_se",
+      "concave points_se",
+      "symmetry_worst",
+      "smoothness_mean",
+      "compactness_se",
+      "concavity_mean",
+      "fractal_dimension_worst",
+      "area_mean",
+      "symmetry_se",
+      "Unnamed: 32",
+      "compactness_mean",
+      "concavity_worst",
+      "concavity_se",
+      "radius_se",
+      "texture_worst",
+      "area_worst",
+      "concave points_worst",
+      "smoothness_se",
+      "perimeter_mean",
+      "fractal_dimension_mean",
+      "compactness_worst",
+      "texture_se",
+      "diagnosis",
+      "id",
+      "radius_mean",
+      "smoothness_worst",
+      "concave points_mean",
+      "area_se",
+      "fractal_dimension_se"
+    ]
+  }
+}
